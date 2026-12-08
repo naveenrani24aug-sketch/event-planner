@@ -1,0 +1,5 @@
+streamlit
+bcrypt
+PyJWT
+pandas
+pytest
