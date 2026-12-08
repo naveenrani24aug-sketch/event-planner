@@ -138,7 +138,7 @@ if page == "Dashboard":
             for e in events if e["date"] == day and e["status"] != "cancelled"], columns=["venue", "event", "start", "end"]),
             {"mark": {"type": "bar", "cornerRadius": 8}, "encoding": {"y": {"field": "venue", "type": "nominal"},
              "x": {"field": "start", "type": "temporal"}, "x2": {"field": "end"}, "color": {"field": "event", "type": "nominal"}}})
-    for key, title in [("status", "Events by status"), ("venues", "Venue hours booked"), ("resources", "Resource usage"), ("conflicts", "Blocked conflicts")]:
+    for key, title in [("status", "Events by status"), ("venues", "Venue hours booked"), ("conflicts", "Blocked conflicts")]:
         st.subheader(title)
         st.dataframe(pd.DataFrame(data[key]), hide_index=True)
 
